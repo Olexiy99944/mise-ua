@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'mise-ua-v13';
+const CACHE_VERSION = 'mirka-v1';
 const APP_SHELL = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', event => {
